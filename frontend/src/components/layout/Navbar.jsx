@@ -37,13 +37,11 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           {user ? (
             <>
-              <span className="hidden sm:inline-flex items-center gap-2 rounded-full bg-[#151126] border border-[#2a2246] px-3.5 py-1.5 text-xs text-zinc-200">
-                <span className="w-2 h-2 rounded-full bg-emerald-400" />
-                {user.full_name || user.username}
-                <span className="text-purple-400 font-medium">
-                  · {user.points ?? 0} pts
-                </span>
-              </span>
+              <Link to="/dashboard">
+                <Button variant="primary" className="px-4 py-1.5 text-xs">
+                  Dashboard
+                </Button>
+              </Link>
               <Button
                 variant="secondary"
                 className="px-4 py-1.5 text-xs"
